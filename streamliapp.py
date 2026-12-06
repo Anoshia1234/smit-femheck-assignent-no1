@@ -11,17 +11,23 @@ from app import SERVICES, SahulatEstimator  # noqa: E402
 
 
 def apply_dark_theme() -> None:
-    """Apply a clean dark-mode look with subtle accent styling."""
+    """Apply a high-contrast dark-mode look with clear light text and sky-blue accents."""
     st.markdown(
         """
         <style>
         .stApp {
-            background-color: #0E1117;
-            color: #F3F4F6;
+            background-color: #0B1120;
+            color: #F8FAFC;
+        }
+        [data-testid="stHeader"] {
+            background-color: #0B1120;
+        }
+        h1, h2, h3, h4, p, span, div, label, .stMarkdown, .stCaption {
+            color: #F8FAFC !important;
         }
         .hero-card {
-            background: linear-gradient(135deg, #161B26 0%, #1F2937 100%);
-            border: 1px solid #2D3748;
+            background: linear-gradient(135deg, #132238 0%, #1E293B 100%);
+            border: 1px solid #38BDF8;
             border-radius: 14px;
             padding: 18px 22px;
             margin-bottom: 18px;
@@ -29,37 +35,44 @@ def apply_dark_theme() -> None:
         .hero-title {
             font-size: 1.65rem;
             font-weight: 700;
-            color: #FFFFFF;
+            color: #FFFFFF !important;
             margin: 0 0 6px 0;
         }
         .hero-sub {
-            font-size: 0.95rem;
-            color: #9CA3AF;
+            font-size: 0.98rem;
+            color: #E0F2FE !important;
             margin: 0;
         }
         div[data-testid="stMetric"] {
-            background-color: #161B26;
-            border: 1px solid #262F40;
+            background-color: #131C2E;
+            border: 1px solid #334155;
             border-radius: 12px;
-            padding: 12px 16px;
+            padding: 14px 18px;
+        }
+        div[data-testid="stMetric"] label {
+            color: #BAE6FD !important;
+            font-weight: 600;
+        }
+        div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+            color: #FFFFFF !important;
+            font-weight: 700;
         }
         .stButton > button {
-            background-color: #2563EB;
-            color: #FFFFFF;
-            border: none;
+            background-color: #0284C7;
+            color: #FFFFFF !important;
+            border: 1px solid #38BDF8;
             border-radius: 8px;
             font-weight: 600;
-            padding: 0.5rem 1.2rem;
+            padding: 0.55rem 1.25rem;
         }
         .stButton > button:hover {
-            background-color: #1D4ED8;
-            color: #FFFFFF;
+            background-color: #0369A1;
+            color: #FFFFFF !important;
         }
         </style>
         """,
         unsafe_allow_html=True,
     )
-
 
 def main() -> None:
     st.set_page_config(
