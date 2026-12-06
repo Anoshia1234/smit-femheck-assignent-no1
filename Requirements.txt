@@ -1,4 +1,5 @@
 ## Requirements
+streamlit
 - **Python Version:** Python 3.x (uses built-in `json` and `pathlib` modules; no external packages required).
 - **Track & Workflow:** Python Tool Track — Sahulat Booking Cost & Cancellation Estimator with track selection and `1. Add`, `2. View`, `3. Exit` menu.
 - **Pricing & Fee Logic:** Calculates PKR min/max price ranges and applies a 20% late-cancellation fee when notice is under 12 hours.
