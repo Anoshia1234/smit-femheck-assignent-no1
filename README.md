@@ -9,7 +9,7 @@
 3. **Core Logic:** Compute min/max PKR cost ranges from base rates and apply a 20% late-cancellation fee when notice is under 12 hours.
 4. **Persistence & Safety:** Save and reload estimates in `sahulat_bookings.json` while handling invalid inputs and missing/corrupt files without crashing.
 5. **Verification:** Validate behavior using 3 documented test cases (normal, invalid, edge), a flowchart, and a 5-slide demo.
-
+https://smit-femheck-assignment-qkx5vfbjzzzggv8bkqntz5.streamlit.app/
 ## How to Run
 ```bash
 python app.py
