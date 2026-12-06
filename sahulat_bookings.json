@@ -1,0 +1,58 @@
+[
+  {
+    "service": "Ac Repair",
+    "base_pkr": 3000,
+    "min_pkr": 2550,
+    "max_pkr": 4200,
+    "cancel_hours": 24.0,
+    "late_fee_pkr": 0
+  },
+  {
+    "service": "Home Cleaning",
+    "base_pkr": 2500,
+    "min_pkr": 2250,
+    "max_pkr": 3250,
+    "cancel_hours": 24.0,
+    "late_fee_pkr": 0
+  },
+  {
+    "service": "Tutoring",
+    "base_pkr": 1500,
+    "min_pkr": 1500,
+    "max_pkr": 1875,
+    "cancel_hours": 24.0,
+    "late_fee_pkr": 0
+  },
+  {
+    "service": "Health Visit",
+    "base_pkr": 2000,
+    "min_pkr": 2000,
+    "max_pkr": 2600,
+    "cancel_hours": 24.0,
+    "late_fee_pkr": 0
+  },
+  {
+    "service": "Home Cleaning",
+    "base_pkr": 2500,
+    "min_pkr": 2250,
+    "max_pkr": 3250,
+    "cancel_hours": 24.0,
+    "late_fee_pkr": 0
+  },
+  {
+    "service": "Home Cleaning",
+    "base_pkr": 2500,
+    "min_pkr": 2250,
+    "max_pkr": 3250,
+    "cancel_hours": 16.0,
+    "late_fee_pkr": 0
+  },
+  {
+    "service": "Home Cleaning",
+    "base_pkr": 2500,
+    "min_pkr": 2250,
+    "max_pkr": 3250,
+    "cancel_hours": 8.0,
+    "late_fee_pkr": 500
+  }
+]
