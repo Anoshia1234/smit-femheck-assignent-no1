@@ -2,10 +2,16 @@ import sys
 from pathlib import Path
 import streamlit as st
 
-# Ensure parent project folder (where app.py lives) is importable
-ROOT_DIR = Path(__file__).resolve().parent.parent
-if str(ROOT_DIR) not in sys.path:
-    sys.path.insert(0, str(ROOT_DIR))
+# Ensure both current folder and parent folder are importable
+CURRENT_DIR = Path(__file__).resolve().parent
+PARENT_DIR = CURRENT_DIR.parent
+
+for path in (str(CURRENT_DIR), str(PARENT_DIR)):
+    if path not in sys.path:
+        sys.path.insert(0, path)
+
+# Use current folder if app.py is here, otherwise fallback to parent folder
+ROOT_DIR = CURRENT_DIR if (CURRENT_DIR / "app.py").exists() else PARENT_DIR
 
 from app import SERVICES, SahulatEstimator  # noqa: E402
 
@@ -73,6 +79,7 @@ def apply_dark_theme() -> None:
         """,
         unsafe_allow_html=True,
     )
+
 
 def main() -> None:
     st.set_page_config(
